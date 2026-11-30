@@ -36,17 +36,16 @@
 
 ## 📊 数据面板
 
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=diyiqiuye&theme=tokyonight" alt="stats" height="180" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=diyiqiuye&theme=tokyonight" alt="repos per language" height="180" />
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=diyiqiuye&theme=tokyonight" alt="most commit language" height="180" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=diyiqiuye&theme=tokyonight&utcOffset=8" alt="productive time" height="180" />
-
-</div>
+<table align="center" border="0">
+  <tr>
+    <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=diyiqiuye&theme=tokyonight" alt="stats" height="175" /></td>
+    <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=diyiqiuye&theme=tokyonight" alt="repos per language" height="175" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=diyiqiuye&theme=tokyonight" alt="most commit language" height="175" /></td>
+    <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=diyiqiuye&theme=tokyonight&utcOffset=8" alt="productive time" height="175" /></td>
+  </tr>
+</table>
 
 ---
 
@@ -67,6 +66,7 @@
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="python" />
 <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="c" />
 <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="cpp" />
+<br/>
 <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="csharp" />
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="java" />
 <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="rust" />
