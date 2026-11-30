@@ -26,7 +26,7 @@
 
 **抖音续火花助手** · 双通道自动续火花工具
 
-`Python` `FastAPI` `Playwright` · MIT · ⭐ 23 · 🍴 14
+`Python` `FastAPI` `Playwright` · MIT
 
 <sub>还有一些没公开的小项目，正在和小猫一起慢慢折腾 🐾</sub>
 
@@ -36,34 +36,23 @@
 
 ## 📊 数据面板
 
-<table align="center">
-  <tr>
-    <td align="center"><b>公开仓库</b><br/><code>2</code></td>
-    <td align="center"><b>获得 Star</b><br/><code>24</code></td>
-    <td align="center"><b>被 Fork</b><br/><code>14</code></td>
-    <td align="center"><b>近一年贡献</b><br/><code>101</code></td>
-    <td align="center"><b>近一年提交</b><br/><code>90</code></td>
-  </tr>
-</table>
-
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=diyiqiuye&show_icons=true&hide_border=true&theme=tokyonight&locale=cn&include_all_commits=true&count_private=true&rank_icon=github" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diyiqiuye&layout=compact&hide_border=true&theme=tokyonight&locale=cn&count_private=true&langs_count=8" alt="top langs" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=diyiqiuye&theme=tokyonight" alt="stats" height="180" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=diyiqiuye&theme=tokyonight" alt="repos per language" height="180" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=diyiqiuye&theme=tokyonight&hide_border=true&locale=zh_Hans&date_format=Y.n.j" alt="streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=diyiqiuye&theme=tokyonight" alt="most commit language" height="180" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=diyiqiuye&theme=tokyonight&utcOffset=8" alt="productive time" height="180" />
 
 </div>
 
 ---
 
-## 🕒 我的作息
+## 🕒 关于我
 
 <div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=diyiqiuye&theme=tokyonight&utcOffset=8" alt="productive time" />
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=diyiqiuye&theme=tokyonight" alt="profile details" width="98%" />
 
