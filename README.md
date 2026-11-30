@@ -36,14 +36,14 @@
 
 ## 📊 数据面板
 
-<table align="center" border="0">
+<table align="center" border="0" width="100%">
   <tr>
-    <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=diyiqiuye&theme=tokyonight" alt="stats" height="175" /></td>
-    <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=diyiqiuye&theme=tokyonight" alt="repos per language" height="175" /></td>
+    <td align="center" width="50%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=diyiqiuye&theme=tokyonight" alt="stats" width="100%" /></td>
+    <td align="center" width="50%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=diyiqiuye&theme=tokyonight" alt="repos per language" width="100%" /></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=diyiqiuye&theme=tokyonight" alt="most commit language" height="175" /></td>
-    <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=diyiqiuye&theme=tokyonight&utcOffset=8" alt="productive time" height="175" /></td>
+    <td align="center" width="50%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=diyiqiuye&theme=tokyonight" alt="most commit language" width="100%" /></td>
+    <td align="center" width="50%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=diyiqiuye&theme=tokyonight&utcOffset=8" alt="productive time" width="100%" /></td>
   </tr>
 </table>
 
