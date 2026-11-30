@@ -16,39 +16,6 @@
 
 ---
 
-## 🚀 最近在折腾
-
-<div align="center">
-
-<a href="https://github.com/diyiqiuye/douyin-keeper">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=diyiqiuye&repo=douyin-keeper&theme=tokyonight&hide_border=true&locale=cn&show_owner=true" alt="douyin-keeper" />
-</a>
-
-**抖音续火花助手** · 双通道自动续火花工具
-
-`Python` `FastAPI` `Playwright` · MIT
-
-<sub>还有一些没公开的小项目，正在和小猫一起慢慢折腾 🐾</sub>
-
-</div>
-
----
-
-## 📊 数据面板
-
-<table align="center" border="0" width="100%">
-  <tr>
-    <td align="center" width="50%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=diyiqiuye&theme=tokyonight" alt="stats" width="100%" /></td>
-    <td align="center" width="50%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=diyiqiuye&theme=tokyonight" alt="repos per language" width="100%" /></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=diyiqiuye&theme=tokyonight" alt="most commit language" width="100%" /></td>
-    <td align="center" width="50%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=diyiqiuye&theme=tokyonight&utcOffset=8" alt="productive time" width="100%" /></td>
-  </tr>
-</table>
-
----
-
 ## 🕒 关于我
 
 <div align="center">
